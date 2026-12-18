@@ -1,0 +1,15 @@
+$m3-breakpoint-compact: '(max-width: 599.98px)';
+
+$m3-breakpoint-medium: '(max-width: 839.98px)';
+$m3-breakpoint-medium-min: '(min-width: 600px)';
+$m3-breakpoint-medium-interval: '(min-width: 600px) and (max-width: 839.98px)';
+
+$m3-breakpoint-expanded: '(max-width: 1199.98px)';
+$m3-breakpoint-expanded-min: '(min-width: 840px)';
+$m3-breakpoint-expanded-interval: '(min-width: 840px) and (max-width: 1199.98px)';
+
+$m3-breakpoint-large: '(max-width: 1599.98px)';
+$m3-breakpoint-large-min: '(min-width: 1200px)';
+$m3-breakpoint-large-interval: '(min-width: 1200px) and (max-width: 1599.98px)';
+
+$m3-breakpoint-extraLarge: '(min-width: 1600px)';

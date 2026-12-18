@@ -1,0 +1,10 @@
+@use '../../styles-other/breakpoints.scss' as *;
+
+.home-container {
+    width: 640px;
+    margin-inline: auto;
+
+    @media #{$m3-breakpoint-expanded} {
+        width: 100%;
+    }
+}
